@@ -1,0 +1,93 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 98.5% 0.003 90;
+    --foreground: 22.5% 0 0;
+    --card: 95.2% 0.018 75;
+    --card-foreground: 22.5% 0 0;
+    --popover: 98.5% 0.003 90;
+    --popover-foreground: 22.5% 0 0;
+    --primary: 72% 0.12 75;
+    --primary-foreground: 98.5% 0.003 90;
+    --secondary: 95.2% 0.018 75;
+    --secondary-foreground: 22.5% 0 0;
+    --muted: 95.2% 0.018 75;
+    --muted-foreground: 55% 0.02 60;
+    --accent: 72% 0.12 75;
+    --accent-foreground: 98.5% 0.003 90;
+    --destructive: 50% 0.2 27;
+    --destructive-foreground: 98.5% 0.003 90;
+    --border: 91% 0.012 75;
+    --input: 91% 0.012 75;
+    --ring: 72% 0.12 75;
+    --radius: 0.75rem;
+    --chart-1: 72% 0.12 75;
+    --chart-2: 55% 0.1 60;
+    --chart-3: 40% 0.08 50;
+    --chart-4: 80% 0.08 80;
+    --chart-5: 65% 0.1 70;
+    --sidebar: 95.2% 0.018 75;
+    --sidebar-foreground: 22.5% 0 0;
+    --sidebar-primary: 72% 0.12 75;
+    --sidebar-primary-foreground: 98.5% 0.003 90;
+    --sidebar-accent: 91% 0.012 75;
+    --sidebar-accent-foreground: 22.5% 0 0;
+    --sidebar-border: 91% 0.012 75;
+    --sidebar-ring: 72% 0.12 75;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Inter", sans-serif;
+    -webkit-font-smoothing: antialiased;
+  }
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(32px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-in-up {
+  animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes waPulse {
+  0%,
+  100% {
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
+  }
+  50% {
+    box-shadow: 0 0 0 12px rgba(37, 211, 102, 0);
+  }
+}
+
+.wa-pulse {
+  animation: waPulse 2.5s infinite;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(28px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+.reveal.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
